@@ -718,7 +718,7 @@
     };
 
     button.addEventListener('click', async () => {
-      const email = button.getAttribute('data-email') || '2308995727@qq.com';
+      const email = button.getAttribute('data-email') || 'zaodianbianpang@qq.com';
       const ok = await copyText(email);
       if (label) label.textContent = ok ? '已复制' : '复制失败';
       button.classList.toggle('is-copied', ok);
