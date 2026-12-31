@@ -94,6 +94,7 @@ html {
   -webkit-text-size-adjust: 100%;
   scrollbar-gutter: stable;
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 html.is-loading,
@@ -1407,14 +1408,14 @@ body.is-ready .hero-title .line-inner {
   width: 100%;
   min-width: 0;
 }
-.project--mori {
+.project--dream {
   width: 84%;
   margin-left: auto;
 }
-.project--atlas {
+.project--lingxi {
   width: 92%;
 }
-.project--nova {
+.project--tide {
   width: 86%;
   margin-left: auto;
 }
@@ -1437,13 +1438,13 @@ body.is-ready .hero-title .line-inner {
   will-change: clip-path;
   isolation: isolate;
 }
-.project--mori .project-media {
-  aspect-ratio: 4 / 4.6;
+.project--dream .project-media {
+  aspect-ratio: 4 / 4.4;
 }
-.project--atlas .project-media {
+.project--lingxi .project-media {
   aspect-ratio: 1 / 1;
 }
-.project--nova .project-media {
+.project--tide .project-media {
   aspect-ratio: 4 / 3.2;
 }
 .project.is-inview .project-media {
@@ -1474,7 +1475,7 @@ body.is-ready .hero-title .line-inner {
   transform: translate3d(0, var(--py, 0px), 0) scale(1.06);
   will-change: transform;
 }
-.project--mori .project-media img {
+.project--dream .project-media img {
   object-position: center 56%;
 }
 .project-media::after {
@@ -2841,9 +2842,9 @@ html.motion-reduce .preloader { display: none !important; }
   .work-index,
   .work-rail-foot { display: none; }
   .work-list { gap: calc(clamp(56px, 10vw, 92px) * var(--site-space, 1)); }
-  .project--mori { width: 90%; }
-  .project--atlas { width: 96%; }
-  .project--nova { width: 90%; }
+  .project--dream { width: 90%; }
+  .project--lingxi { width: 96%; }
+  .project--tide { width: 90%; }
 
   .about-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -2912,13 +2913,13 @@ html.motion-reduce .preloader { display: none !important; }
 
   .work { padding-top: calc(var(--section-y) + 18px); }
   .section-title { font-size: calc(clamp(2.5rem, 10vw, 4rem) * var(--site-type, 1)); }
-  .project--mori,
-  .project--atlas,
-  .project--nova {
+  .project--dream,
+  .project--lingxi,
+  .project--tide {
     width: 100%;
     margin-left: 0;
   }
-  .project--mori .project-media { aspect-ratio: 4 / 4.35; }
+  .project--dream .project-media { aspect-ratio: 4 / 4.35; }
   .project-sub {
     flex-direction: column;
     align-items: flex-start;
